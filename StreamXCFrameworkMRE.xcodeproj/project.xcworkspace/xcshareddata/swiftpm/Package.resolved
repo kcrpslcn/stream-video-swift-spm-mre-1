@@ -1,0 +1,33 @@
+{
+  "originHash" : "ed97b6889dd726bb2729267050c0891665dcf99b0bcd18e9d225fd107cf99d76",
+  "pins" : [
+    {
+      "identity" : "stream-video-swift-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-video-swift-spm/",
+      "state" : {
+        "revision" : "d3759d6b50d4ecbfcd42472641422b95d17fc481",
+        "version" : "1.40.0"
+      }
+    },
+    {
+      "identity" : "stream-video-swift-webrtc",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-video-swift-webrtc.git",
+      "state" : {
+        "revision" : "207babac15c2151969b8fc1c6c1bfecf0ceb5daf",
+        "version" : "125.6422.65"
+      }
+    },
+    {
+      "identity" : "swift-protobuf",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-protobuf.git",
+      "state" : {
+        "revision" : "d72aed98f8253ec1aa9ea1141e28150f408cf17f",
+        "version" : "1.29.0"
+      }
+    }
+  ],
+  "version" : 3
+}

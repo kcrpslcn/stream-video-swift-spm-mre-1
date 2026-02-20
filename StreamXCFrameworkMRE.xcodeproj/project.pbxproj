@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A53410722F48AEE200663086 /* StreamVideo in Frameworks */ = {isa = PBXBuildFile; productRef = A53410712F48AEE200663086 /* StreamVideo */; };
+		A53410742F48AEE200663086 /* StreamVideoSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = A53410732F48AEE200663086 /* StreamVideoSwiftUI */; };
+		A53410762F48AEE200663086 /* StreamVideoUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = A53410752F48AEE200663086 /* StreamVideoUIKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A53410622F48ADFB00663086 /* StreamXCFrameworkMRE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StreamXCFrameworkMRE.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +29,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A53410742F48AEE200663086 /* StreamVideoSwiftUI in Frameworks */,
+				A53410762F48AEE200663086 /* StreamVideoUIKit in Frameworks */,
+				A53410722F48AEE200663086 /* StreamVideo in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +74,9 @@
 			);
 			name = StreamXCFrameworkMRE;
 			packageProductDependencies = (
+				A53410712F48AEE200663086 /* StreamVideo */,
+				A53410732F48AEE200663086 /* StreamVideoSwiftUI */,
+				A53410752F48AEE200663086 /* StreamVideoUIKit */,
 			);
 			productName = StreamXCFrameworkMRE;
 			productReference = A53410622F48ADFB00663086 /* StreamXCFrameworkMRE.app */;
@@ -94,6 +106,11 @@
 			);
 			mainGroup = A53410592F48ADFB00663086;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A53410702F48AEE200663086 /* XCRemoteSwiftPackageReference "stream-video-swift-spm" */,
+				A53410772F48AFAB00663086 /* XCRemoteSwiftPackageReference "swift-protobuf" */,
+				A534107C2F48B04600663086 /* XCRemoteSwiftPackageReference "stream-video-swift-webrtc" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A53410632F48ADFB00663086 /* Products */;
 			projectDirPath = "";
@@ -351,6 +368,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A53410702F48AEE200663086 /* XCRemoteSwiftPackageReference "stream-video-swift-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/GetStream/stream-video-swift-spm/";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.40.0;
+			};
+		};
+		A53410772F48AFAB00663086 /* XCRemoteSwiftPackageReference "swift-protobuf" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-protobuf.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.29.0;
+			};
+		};
+		A534107C2F48B04600663086 /* XCRemoteSwiftPackageReference "stream-video-swift-webrtc" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/GetStream/stream-video-swift-webrtc.git";
+			requirement = {
+				kind = exactVersion;
+				version = 125.6422.65;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A53410712F48AEE200663086 /* StreamVideo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A53410702F48AEE200663086 /* XCRemoteSwiftPackageReference "stream-video-swift-spm" */;
+			productName = StreamVideo;
+		};
+		A53410732F48AEE200663086 /* StreamVideoSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A53410702F48AEE200663086 /* XCRemoteSwiftPackageReference "stream-video-swift-spm" */;
+			productName = StreamVideoSwiftUI;
+		};
+		A53410752F48AEE200663086 /* StreamVideoUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A53410702F48AEE200663086 /* XCRemoteSwiftPackageReference "stream-video-swift-spm" */;
+			productName = StreamVideoUIKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A534105A2F48ADFB00663086 /* Project object */;
 }
